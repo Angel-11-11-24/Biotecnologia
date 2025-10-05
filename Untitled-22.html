@@ -1,0 +1,2020 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Innovación en la Biotecnología</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      line-height: 1.6;
+    }
+    h1, h2, h3 {
+      font-weight: 700;
+    }
+    .navbar {
+      background-color: rgba(0,0,0,0.6);
+      border-radius: 0 0 20px 20px;
+    }
+    .hero {
+      text-align: center;
+      padding: 5rem 2rem;
+    }
+    .hero img {
+      max-width: 260px;
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+    .card {
+      border-radius: 20px;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      color: white;
+      transition: transform 0.3s ease;
+      min-height: 280px;
+    }
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+    }
+    .section-title {
+      text-align: center;
+      margin: 4rem 0 2rem;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: rgba(0,0,0,0.7);
+      border-radius: 20px 20px 0 0;
+      margin-top: 3rem;
+    }
+    /* 🎨 Estilo del buscador interno */
+#buscador {
+  text-align: center;
+}
+
+#searchInput {
+  max-width: 600px;
+  margin: 0 auto;
+  border: none;
+  outline: none;
+  font-size: 1.1rem;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  color: white;
+  border-radius: 30px;
+  padding: 12px 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  transition: all 0.3s ease-in-out;
+}
+
+#searchInput::placeholder {
+  color: #ddd;
+  font-style: italic;
+}
+
+#searchInput:focus {
+  background: rgba(255,255,255,0.25);
+  box-shadow: 0 6px 25px rgba(0,0,0,0.5);
+  transform: scale(1.02);
+}
+
+/* Resultados */
+#searchResults {
+  max-width: 600px;
+  margin: 15px auto 0;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+#searchResults li {
+  background: rgba(255,255,255,0.1);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+#searchResults li:hover {
+  background: rgba(255,255,255,0.3);
+  transform: scale(1.02);
+}
+
+  </style>
+
+</head>
+<body>
+
+  <style>
+body {
+font-family: Arial, sans-serif;
+background-color: #f5f5f5;
+margin: 0;
+padding: 0;
+}
+header, nav, footer {
+background-color: #333;
+color: #fff;
+padding: 1em;
+text-align: center;
+}
+nav a {
+color: #fff;
+margin: 0 10px;
+text-decoration: none;
+}
+nav a:hover {
+text-decoration: underline;
+}
+.navbar {
+      background-color: rgba(0,0,0,0.8);
+      border-radius: 0 0 20px 20px;
+    }
+main {
+padding: 2em;
+}
+</style>
+</head>
+
+<!-- 🌌 Sección Parallax -->
+<section class="parallax">
+  <div class="overlay">
+    <h2>Innovación sin límites</h2>
+    <p>La biotecnología impulsa el futuro de la humanidad.</p>
+  </div>
+</section>
+
+<style>
+.parallax {
+  background-image: url('https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?auto=format&fit=crop&w=1200&q=60');
+  height: 60vh;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+.parallax .overlay {
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.parallax h2 {
+  font-size: 2.5rem;
+  text-shadow: 0 0 20px #00f2fe;
+}
+</style>
+
+<body>
+<nav>
+<a href="Untitled-22.html">Inicio</a>
+<a href="22.html">Inteligencia Artificial en la Biotecnología</a>
+<a href="23.html">Nanotecnología en la Biotecnología</a>
+<a href="24.html">Bioimpresión 3D de Órganos y Tejidos</a>
+</nav>
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand text-white fw-bold" href="#">🔬 BIOTECNOLOGÍA</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#ventajas">Ventajas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#defectos">Desventajas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tipos">Tipos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#etica">Dilema Ético</a></li>
+          <li class="nav-item"><a class="nav-link" href="#estadisticas">Estadísticas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#mapa">Mapa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#futuro">Futuro</a></li>
+          <li class="nav-item"><a class="nav-link" href="#carrusel">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="#laboratorio">Laboratorio</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!-- Div del cursor -->
+<div class="custom-cursor cursor-laser" id="customCursor"></div>
+
+<!-- Botón para alternar cursor -->
+<button id="cursorToggle" class="btn btn-info">🔀 Cambiar Cursor</button>
+
+
+<!-- 🔎 Buscador interno -->
+<section id="buscador" class="container my-5">
+  <h2 class="section-title">🔎 Buscador Interno</h2>
+  <input type="text" id="searchInput" class="form-control p-3 rounded-3 shadow" placeholder="Escribe para buscar...">
+  <ul id="searchResults" class="list-group mt-3"></ul>
+</section>
+
+<script>
+const searchInput = document.getElementById("searchInput");
+const searchResults = document.getElementById("searchResults");
+
+// Secciones a buscar (puedes agregar más IDs de tu página)
+const secciones = [
+  { id: "ventajas", nombre: "Ventajas de la Biotecnología" },
+  { id: "defectos", nombre: "Desventajas y Riesgos" },
+  { id: "historia", nombre: "Historia y Evolución" },
+  { id: "futuro", nombre: "Futuro de la Biotecnología" },
+  { id: "linea-tiempo", nombre: "Línea de Tiempo" },
+  { id: "cuestionario", nombre: "Cuestionario de 10 Preguntas" },
+];
+
+searchInput.addEventListener("input", () => {
+  const query = searchInput.value.toLowerCase();
+  searchResults.innerHTML = "";
+
+  if (query.length > 1) {
+    const filtrados = secciones.filter(sec => sec.nombre.toLowerCase().includes(query));
+    
+    if (filtrados.length > 0) {
+      filtrados.forEach(sec => {
+        const li = document.createElement("li");
+        li.className = "list-group-item list-group-item-action";
+        li.innerHTML = sec.nombre;
+        li.onclick = () => {
+          document.getElementById(sec.id).scrollIntoView({ behavior: "smooth" });
+        };
+        searchResults.appendChild(li);
+      });
+    } else {
+      searchResults.innerHTML = `<li class="list-group-item">❌ No se encontraron resultados</li>`;
+    }
+  }
+});
+</script>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>🌱 Innovación en la Biotecnología</h1>
+    <p class="lead">Un viaje juvenil hacia el futuro de la ciencia, la medicina y el planeta.</p>
+    <img src="https://cdn-icons-png.flaticon.com/512/2910/2910768.png" alt="Biotech Icon">
+  </section>
+
+  <!-- Ventajas Section -->
+  <section id="ventajas">
+    <h2 class="section-title">✨ Ventajas de la Biotecnología</h2>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card p-4">
+            <h3>🧬 Edición genética</h3>
+            <p>CRISPR-Cas9 abre la posibilidad de curar enfermedades y mejorar cultivos resistentes.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4">
+            <h3>🤖 Inteligencia Artificial</h3>
+            <p>La IA analiza millones de datos biológicos y acelera la creación de fármacos.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4">
+            <h3>🧪 Biología sintética</h3>
+            <p>Diseño de organismos y materiales sostenibles que no existen en la naturaleza.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4">
+            <h3>🧫 Nanotecnología</h3>
+            <p>Nanopartículas que transportan medicinas directo a las células enfermas.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4">
+            <h3>🖨️ Impresión 3D</h3>
+            <p>Creación de tejidos y órganos artificiales para salvar vidas en el futuro.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4">
+            <h3>🌍 Biorremediación</h3>
+            <p>Uso de organismos vivos para limpiar contaminación ambiental y suelos dañados.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Defectos Section -->
+  <section id="defectos">
+    <h2 class="section-title">⚠️ Desventajas y Riesgos</h2>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card p-4">
+            <h3>⚖️ Ética</h3>
+            <p>Modificar el ADN humano abre debates sobre “bebés de diseño” y desigualdad social.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card p-4">
+            <h3>🌿 Medio Ambiente</h3>
+            <p>Los cultivos transgénicos podrían causar desequilibrios ecológicos y pérdida de biodiversidad.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card p-4">
+            <h3>🧍‍♂️ Salud</h3>
+            <p>Los efectos a largo plazo de algunos OGM y terapias avanzadas aún son desconocidos.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card p-4">
+            <h3>💼 Poder corporativo</h3>
+            <p>Las grandes farmacéuticas y biotecnológicas pueden monopolizar tecnologías.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Historia Section -->
+  <section id="historia">
+    <h2 class="section-title">📜 Historia y Evolución</h2>
+    <div class="container">
+      <div class="card p-4">
+        <p>
+          La biotecnología no es nueva: comenzó con la fermentación hace miles de años para producir pan, cerveza y vino.
+          En el siglo XX, los descubrimientos en genética revolucionaron la ciencia, y con el ADN recombinante en los 70’s
+          surgió la biotecnología moderna. Hoy, con CRISPR, IA y nanotecnología, estamos en una era donde lo imposible parece posible.
+        </p>
+      </div>
+    </div>
+  </section>
+  <meta charset="UTF-8">
+  <title>Innovación en la Biotecnología</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+    }
+    h1, h2, h3 {
+      font-weight: 700;
+    }
+    .navbar {
+      background-color: rgba(0,0,0,0.6);
+      border-radius: 0 0 20px 20px;
+    }
+    .hero {
+      text-align: center;
+      padding: 5rem 2rem;
+    }
+    .hero img {
+      max-width: 260px;
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+    .card {
+      border-radius: 20px;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      color: white;
+      transition: transform 0.3s ease;
+      min-height: 280px;
+    }
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+    }
+    .section-title {
+      text-align: center;
+      margin: 4rem 0 2rem;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: rgba(0,0,0,0.7);
+      border-radius: 20px 20px 0 0;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<!-- 📅 Línea de Tiempo Vertical -->
+<section id="linea-tiempo" class="container my-5">
+  <h2 class="section-title">📅 Línea de Tiempo de la Biotecnología</h2>
+  <div class="timeline-vertical">
+    <div class="timeline-v-item">
+      <div class="timeline-v-icon">🍞</div>
+      <div class="timeline-v-content">
+        <h3>8000 a.C.</h3>
+        <p>Primeros usos de la biotecnología: fermentación para producir pan, cerveza y vino.</p>
+      </div>
+    </div>
+    <div class="timeline-v-item">
+      <div class="timeline-v-icon">💉</div>
+      <div class="timeline-v-content">
+        <h3>1928</h3>
+        <p>Descubrimiento de la penicilina, inicio de la biotecnología moderna en medicina.</p>
+      </div>
+    </div>
+    <div class="timeline-v-item">
+      <div class="timeline-v-icon">🧬</div>
+      <div class="timeline-v-content">
+        <h3>1973</h3>
+        <p>Se desarrolla el ADN recombinante, marcando el nacimiento de la biotecnología moderna.</p>
+      </div>
+    </div>
+    <div class="timeline-v-item">
+      <div class="timeline-v-icon">🧫</div>
+      <div class="timeline-v-content">
+        <h3>2003</h3>
+        <p>Finalización del Proyecto Genoma Humano, abriendo el camino a la medicina personalizada.</p>
+      </div>
+    </div>
+    <div class="timeline-v-item">
+      <div class="timeline-v-icon">🧪</div>
+      <div class="timeline-v-content">
+        <h3>2012</h3>
+        <p>Aparece la técnica CRISPR-Cas9, revolucionando la edición genética.</p>
+      </div>
+    </div>
+    <div class="timeline-v-item">
+      <div class="timeline-v-icon">🤖</div>
+      <div class="timeline-v-content">
+        <h3>2020+</h3>
+        <p>Avances en IA, nanotecnología y bioimpresión 3D para salvar vidas y cuidar el planeta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 🎨 Estilos para la línea de tiempo vertical -->
+<style>
+.timeline-vertical {
+  position: relative;
+  margin: 2rem auto;
+  padding-left: 30px;
+  border-left: 4px solid #4facfe;
+}
+
+.timeline-v-item {
+  position: relative;
+  margin-bottom: 2rem;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.timeline-v-item.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.timeline-v-icon {
+  position: absolute;
+  left: -34px;
+  top: 0;
+  background: linear-gradient(135deg, #00f2fe, #4facfe);
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.timeline-v-content {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  padding: 1rem 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.timeline-v-content h3 {
+  margin-bottom: 0.5rem;
+  color: #00f2fe;
+}
+</style>
+
+<!-- ✨ Animación al hacer scroll -->
+<script>
+const itemsV = document.querySelectorAll(".timeline-v-item");
+
+function mostrarScrollVertical() {
+  const trigger = window.innerHeight * 0.85;
+  itemsV.forEach(item => {
+    const rect = item.getBoundingClientRect();
+    if (rect.top < trigger) {
+      item.classList.add("visible");
+    }
+  });
+}
+
+window.addEventListener("scroll", mostrarScrollVertical);
+mostrarScrollVertical();
+</script>
+
+<body>
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>🌱 Innovación en la Biotecnología</h1>
+    <p class="lead">Un viaje juvenil hacia el futuro de la ciencia, la medicina y el planeta.</p>
+    <img src="https://cdn-icons-png.flaticon.com/512/2910/2910768.png" alt="Biotech Icon">
+  </section>
+
+  <!-- Carrusel Futurista -->
+  <section id="carrusel" class="container my-5">
+  <h2 class="section-title">🚀 Galería Futurista</h2>
+  <div class="mx-auto" style="width:40%;">
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner rounded-4 shadow-lg">
+        <div class="carousel-item active">
+          <img src="https://th.bing.com/th/id/OIP.g-2nmMwYK8ttbEuct8co3AHaHa?w=187&h=187&c=7&r=0&o=7&pid=1.7&rm=3" class="d-block w-100" alt="ADN Futurista">
+        </div>
+        <div class="carousel-item">
+          <img src="https://th.bing.com/th/id/OIP.EcAPqZOy87nGQ5-syU5eDQHaEj?w=243&h=180&c=7&r=0&o=7&pid=1.7&rm=3" class="d-block w-100" alt="Biotecnología Médica">
+        </div>
+        <div class="carousel-item">
+          <img src="data:image/webp;base64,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" class="d-block w-100" alt="Laboratorio Futuro">
+        </div>
+        <div class="carousel-item">
+          <img src="data:image/webp;base64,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" class="d-block w-100" alt="Nanotecnología">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+  <!-- Cuestionario Section -->
+<section id="cuestionario" class="container my-5">
+  <h2 class="section-title">📝 Cuestionario de 10 Preguntas</h2>
+  <form id="quizForm" class="p-4 bg-dark rounded-4">
+
+    <div class="mb-3">
+      <label class="form-label">1. ¿Qué técnica revolucionó la edición genética?</label>
+      <input type="text" class="form-control" name="q1">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">2. Menciona una ventaja de la biotecnología.</label>
+      <input type="text" class="form-control" name="q2">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">3. ¿Qué riesgo ambiental pueden tener los transgénicos?</label>
+      <input type="text" class="form-control" name="q3">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">4. ¿Qué utiliza la nanotecnología para curar enfermedades?</label>
+      <input type="text" class="form-control" name="q4">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">5. ¿En qué década del siglo XX surgió la biotecnología moderna?</label>
+      <input type="text" class="form-control" name="q5">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">6. ¿Qué crea la biología sintética?</label>
+      <input type="text" class="form-control" name="q6">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">7. ¿Qué papel juega la inteligencia artificial en la biotecnología?</label>
+      <input type="text" class="form-control" name="q7">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">8. ¿Qué debate ético genera la edición genética?</label>
+      <input type="text" class="form-control" name="q8">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">9. ¿Qué es la biorremediación?</label>
+      <input type="text" class="form-control" name="q9">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">10. ¿Qué tecnología permite imprimir órganos artificiales?</label>
+      <input type="text" class="form-control" name="q10">
+    </div>
+
+    <button type="submit" class="btn btn-success mt-3">Enviar respuestas</button>
+  </form>
+
+  <div id="resultado" class="mt-4"></div>
+</section>
+
+<script>
+document.getElementById("quizForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  // Respuestas correctas
+  const respuestas = {
+    q1: "crispr",
+    q2: "curar",
+    q3: "biodiversidad",
+    q4: "nanopartículas",
+    q5: "1970",
+    q6: "organismos",
+    q7: "analizar datos",
+    q8: "ética",
+    q9: "limpiar",
+    q10: "impresión 3d"
+  };
+
+  let puntaje = 0;
+  const formData = new FormData(this);
+
+  for (let [key, value] of formData.entries()) {
+    if (value.toLowerCase().includes(respuestas[key])) {
+      puntaje++;
+    }
+  }
+
+  document.getElementById("resultado").innerHTML = `
+    <div class="alert alert-info rounded-4 shadow">
+      ✅ Has obtenido <strong>${puntaje}/10</strong> respuestas correctas.
+    </div>`;
+});
+</script>
+
+<!-- =========================
+   Simulador ADN
+========================= -->
+<section id="simuladorADN" class="container my-5">
+  <h2 class="section-title">🧬 Simulador de Secuencias de ADN</h2>
+  <div class="card p-4 text-center">
+    <p>Haz clic en el botón para generar una secuencia de ADN aleatoria.</p>
+    <button id="generateDNA" class="btn btn-success mb-3">Generar ADN</button>
+    <pre id="dnaOutput" style="background:black; color:#00ffea; padding:1rem; border-radius:8px; height:200px; overflow:auto; text-align:left; font-family:monospace; font-size:14px;"></pre>
+    <button id="copyDNA" class="btn btn-outline-info mt-2" style="display:none;">📋 Copiar al portapapeles</button>
+  </div>
+</section>
+
+<script>
+/* =========================
+   Simulador ADN
+========================= */
+const generateBtn = document.getElementById("generateDNA");
+const dnaOutput = document.getElementById("dnaOutput");
+const copyBtn = document.getElementById("copyDNA");
+
+function generateDNASequence(length=200) {
+  const bases = ["A","T","G","C"];
+  let seq = "";
+  for (let i=0;i<length;i++) {
+    seq += bases[Math.floor(Math.random()*bases.length)];
+    if ((i+1)%50===0) seq += "\\n"; // saltos de línea cada 50 bases
+  }
+  return seq;
+}
+
+function typeWriter(text, el, speed=10) {
+  el.textContent = "";
+  let i = 0;
+  function typing() {
+    if (i < text.length) {
+      el.textContent += text.charAt(i);
+      i++;
+      setTimeout(typing, speed);
+    }
+  }
+  typing();
+}
+
+generateBtn.addEventListener("click", () => {
+  const dnaSeq = generateDNASequence(500); // genera 500 bases
+  typeWriter(dnaSeq, dnaOutput, 2);
+  copyBtn.style.display = "inline-block";
+  copyBtn.dataset.sequence = dnaSeq;
+});
+
+copyBtn.addEventListener("click", () => {
+  navigator.clipboard.writeText(copyBtn.dataset.sequence).then(()=>{
+    copyBtn.textContent = "✅ Copiado";
+    setTimeout(()=> copyBtn.textContent = "📋 Copiar al portapapeles",1500);
+  });
+});
+</script>
+
+
+<!-- 🔝 Botón Volver al Inicio -->
+<button id="btnTop" title="Volver arriba">⬆️</button>
+
+<style>
+#btnTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 1000;
+  font-size: 22px;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  display: none;
+  transition: all 0.3s ease-in-out;
+}
+
+#btnTop:hover {
+  background: rgba(255,255,255,0.4);
+  transform: scale(1.1);
+}
+</style>
+
+<!-- 🧬 Juego de Memorama -->
+<section id="memorama" class="container my-5 text-center">
+  <h2 class="section-title">🧠 Juego de Memorama Biotecnológico</h2>
+  <p>Haz clic en las cartas y encuentra las parejas relacionadas con biotecnología.</p>
+  
+  <div class="d-flex justify-content-center gap-4 mt-3">
+    <p><b>⏱️ Tiempo:</b> <span id="time">0</span> s</p>
+    <p><b>🎯 Movimientos:</b> <span id="moves">0</span></p>
+  </div>
+
+  <div id="game-board" class="d-grid gap-2"></div>
+  <p id="status" class="mt-3 fw-bold"></p>
+</section>
+
+<style>
+#game-board {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  grid-gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.card-memo {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: transparent;
+  cursor: pointer;
+  transition: all 0.4s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.card-memo.flipped {
+  background: white;
+  color: black;
+  transform: rotateY(180deg);
+}
+</style>
+
+<script>
+const items = ["🧬","🧫","🌱","🦠","💉","🧪","⚗️","🔬"];
+let cards = [...items, ...items]; // duplicar para parejas
+cards = cards.sort(() => Math.random() - 0.5);
+
+const board = document.getElementById("game-board");
+const status = document.getElementById("status");
+const movesEl = document.getElementById("moves");
+const timeEl = document.getElementById("time");
+
+let firstCard = null;
+let secondCard = null;
+let lock = false;
+let matches = 0;
+let moves = 0;
+let time = 0;
+let timerInterval = null;
+let gameStarted = false;
+
+// Crear las cartas
+cards.forEach((item, index) => {
+  const card = document.createElement("div");
+  card.classList.add("card-memo");
+  card.dataset.value = item;
+  card.dataset.index = index;
+
+  card.addEventListener("click", () => {
+    if (!gameStarted) {
+      startTimer();
+      gameStarted = true;
+    }
+
+    if (lock || card.classList.contains("flipped")) return;
+
+    card.classList.add("flipped");
+    card.textContent = item;
+
+    if (!firstCard) {
+      firstCard = card;
+    } else {
+      secondCard = card;
+      moves++;
+      movesEl.textContent = moves;
+      checkMatch();
+    }
+  });
+
+  board.appendChild(card);
+});
+
+function checkMatch() {
+  if (firstCard.dataset.value === secondCard.dataset.value) {
+    matches++;
+    resetTurn();
+    if (matches === items.length) {
+      clearInterval(timerInterval);
+      status.textContent = `🎉 ¡Felicidades! Completaste el Memorama en ${time} segundos con ${moves} movimientos.`;
+    }
+  } else {
+    lock = true;
+    setTimeout(() => {
+      firstCard.classList.remove("flipped");
+      secondCard.classList.remove("flipped");
+      firstCard.textContent = "";
+      secondCard.textContent = "";
+      resetTurn();
+    }, 1000);
+  }
+}
+
+function resetTurn() {
+  firstCard = null;
+  secondCard = null;
+  lock = false;
+}
+
+function startTimer() {
+  timerInterval = setInterval(() => {
+    time++;
+    timeEl.textContent = time;
+  }, 1000);
+}
+</script>
+
+<!-- 📊 Tabla de Información sobre Biotecnología -->
+<section id="tabla-info" class="container my-5">
+  <h2 class="section-title text-center">📊 Información Clave sobre Biotecnología</h2>
+  <p class="text-center">Resumen de aspectos importantes en el campo de la biotecnología.</p>
+
+  <div class="table-responsive">
+    <table class="table table-dark table-striped table-bordered align-middle text-center rounded-4 shadow">
+      <thead class="table-success">
+        <tr>
+          <th>Área</th>
+          <th>Aplicación</th>
+          <th>Beneficios</th>
+          <th>Riesgos/Retos</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>🌱 Agricultura</td>
+          <td>Cultivos transgénicos resistentes a plagas</td>
+          <td>Mayor producción, menos pesticidas</td>
+          <td>Pérdida de biodiversidad, dependencia tecnológica</td>
+        </tr>
+        <tr>
+          <td>💉 Medicina</td>
+          <td>Edición genética (CRISPR)</td>
+          <td>Curar enfermedades genéticas</td>
+          <td>Dilemas éticos, riesgos en humanos</td>
+        </tr>
+        <tr>
+          <td>🧪 Industria</td>
+          <td>Producción de enzimas y biocombustibles</td>
+          <td>Energía renovable, procesos más limpios</td>
+          <td>Costos de producción elevados</td>
+        </tr>
+        <tr>
+          <td>🌍 Medio Ambiente</td>
+          <td>Biorremediación (limpieza con microorganismos)</td>
+          <td>Reducción de contaminación</td>
+          <td>Impactos ecológicos inesperados</td>
+        </tr>
+        <tr>
+          <td>🧬 Futuro</td>
+          <td>Impresión 3D de órganos</td>
+          <td>Salvar vidas, avances en trasplantes</td>
+          <td>Disponibilidad, acceso desigual</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 📊 Sección de Estadísticas -->
+<section id="estadisticas" class="container my-5">
+  <h2 class="section-title">📊 Estadísticas en Biotecnología</h2>
+  <div class="row g-4">
+    <div class="col-md-6">
+      <canvas id="grafica1"></canvas>
+    </div>
+    <div class="col-md-6">
+      <canvas id="grafica2"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+// 🎨 Función para cambiar color según el valor
+function colorPorValor(valor, max) {
+  const intensidad = valor / max; // Normaliza entre 0 y 1
+  const rojo = Math.floor(255 * intensidad);
+  const verde = Math.floor(200 * (1 - intensidad));
+  return `rgba(${rojo}, ${verde}, 150, 0.8)`; 
+}
+
+// Gráfica de barras: crecimiento del mercado biotecnológico
+const ctx1 = document.getElementById('grafica1').getContext('2d');
+const datos1 = [270, 340, 410, 560, 720];
+const max1 = Math.max(...datos1);
+
+new Chart(ctx1, {
+  type: 'bar',
+  data: {
+    labels: ['2015', '2017', '2019', '2021', '2023'],
+    datasets: [{
+      label: 'Mercado en Billones USD',
+      data: datos1,
+      backgroundColor: datos1.map(v => colorPorValor(v, max1)),
+      borderColor: datos1.map(v => colorPorValor(v, max1)),
+      borderWidth: 2,
+      borderRadius: 10
+    }]
+  },
+  options: {
+    responsive: true,
+    animation: {
+      duration: 2000,
+      easing: 'easeOutBounce'
+    },
+    scales: {
+      y: { beginAtZero: true }
+    }
+  }
+});
+
+// Gráfica de líneas: avances en CRISPR
+const ctx2 = document.getElementById('grafica2').getContext('2d');
+const datos2 = [50, 200, 600, 1200, 2500, 4000];
+const max2 = Math.max(...datos2);
+
+new Chart(ctx2, {
+  type: 'line',
+  data: {
+    labels: ['2012', '2014', '2016', '2018', '2020', '2022'],
+    datasets: [{
+      label: 'Avances en CRISPR (Publicaciones científicas)',
+      data: datos2,
+      fill: true,
+      backgroundColor: 'rgba(0,0,0,0)', // transparente para el área
+      borderColor: (ctx) => {
+        const valor = datos2[ctx.dataIndex];
+        return colorPorValor(valor, max2);
+      },
+      borderWidth: 3,
+      tension: 0.4,
+      pointBackgroundColor: (ctx) => {
+        const valor = datos2[ctx.dataIndex];
+        return colorPorValor(valor, max2);
+      },
+      pointBorderColor: 'white',
+      pointRadius: 6
+    }]
+  },
+  options: {
+    responsive: true,
+    animation: {
+      duration: 2500,
+      easing: 'easeInOutQuart'
+    },
+    scales: {
+      y: { beginAtZero: true }
+    }
+  }
+});
+</script>
+
+<CENTER> <p><img alt="Cambiar imagen" height="140" onmouseout="this.src='i:\imagen1.webp';" onmouseover="this.src='i:\imagen2.webp';" src="i:\imagen1.webp" /></p> </CENTER>
+
+<!-- 🌐 Futuro de la Biotecnología -->
+<section id="futuro" class="container my-5">
+  <h2 class="section-title">🔮 Futuro de la Biotecnología</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card p-4">
+        <h3>⚡ Biocombustibles de nueva generación</h3>
+        <p>La biotecnología permitirá producir energía limpia a partir de algas, bacterias y residuos orgánicos.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-4">
+        <h3>🧬 Terapias personalizadas</h3>
+        <p>Gracias al análisis genético, cada paciente recibirá medicamentos diseñados para su ADN.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-4">
+        <h3>🌍 Biohacking y salud</h3>
+        <p>El futuro traerá dispositivos implantables que monitorean y mejoran funciones del cuerpo humano.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-4">
+        <h3>🧫 Agricultura futurista</h3>
+        <p>Cultivos inteligentes resistentes a plagas y sequías, reduciendo la crisis alimentaria global.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-4">
+        <h3>🖨️ Bioimpresión avanzada</h3>
+        <p>Órganos y tejidos impresos en 3D listos para trasplantes personalizados en hospitales.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-4">
+        <h3>🤖 Integración IA + Biología</h3>
+        <p>La inteligencia artificial permitirá descubrir fármacos y diseñar proteínas en cuestión de horas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tipos" class="container my-5 pt-4">
+    <h2 class="section-title text-center mb-5">🌈 Los Tipos de Biotecnología por Colores</h2>
+    <p class="text-center lead">La biotecnología se clasifica con un código de colores para entender sus diferentes áreas de aplicación.</p>
+
+    <div class="accordion mx-auto" id="accordionTipos" style="max-width: 900px;">
+
+      <div class="accordion-item" style="background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 0, 0, 0.5);">
+        <h2 class="accordion-header" id="headingRed">
+          <button class="accordion-button collapsed text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseRed" aria-expanded="false" aria-controls="collapseRed" style="background: rgba(255, 0, 0, 0.4); font-weight: bold;">
+            🔴 Biotecnología Roja (Salud)
+          </button>
+        </h2>
+        <div id="collapseRed" class="accordion-collapse collapse" aria-labelledby="headingRed" data-bs-parent="#accordionTipos">
+          <div class="accordion-body text-start">
+            <p>Se enfoca en áreas médicas y sanitarias. Es la más conocida e incluye la **creación de vacunas**, el desarrollo de **nuevas terapias génicas** y el **diagnóstico molecular** de enfermedades.</p>
+            <p class="mb-0 text-info">**Ejemplos:** Producción de insulina recombinante, desarrollo de kits de prueba rápida, e investigación en células madre.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item mt-2" style="background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(0, 128, 0, 0.5);">
+        <h2 class="accordion-header" id="headingGreen">
+          <button class="accordion-button collapsed text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseGreen" aria-expanded="false" aria-controls="collapseGreen" style="background: rgba(0, 128, 0, 0.4); font-weight: bold;">
+            🟢 Biotecnología Verde (Agro)
+          </button>
+        </h2>
+        <div id="collapseGreen" class="accordion-collapse collapse" aria-labelledby="headingGreen" data-bs-parent="#accordionTipos">
+          <div class="accordion-body text-start">
+            <p>Se aplica a la agricultura y los procesos alimentarios. Su objetivo es mejorar la calidad y la producción de alimentos.</p>
+            <p class="mb-0 text-info">**Ejemplos:** Creación de cultivos **transgénicos** resistentes a plagas (como el Maíz BT), desarrollo de biofertilizantes y biocombustibles vegetales.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="accordion-item mt-2" style="background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.5);">
+        <h2 class="accordion-header" id="headingWhite">
+          <button class="accordion-button collapsed text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseWhite" aria-expanded="false" aria-controls="collapseWhite" style="background: rgba(180, 180, 180, 0.4); font-weight: bold;">
+            ⚪ Biotecnología Blanca (Industrial)
+          </button>
+        </h2>
+        <div id="collapseWhite" class="accordion-collapse collapse" aria-labelledby="headingWhite" data-bs-parent="#accordionTipos">
+          <div class="accordion-body text-start">
+            <p>Se centra en la mejora de procesos industriales. Busca crear productos de forma más **eficiente** y **ecológica** utilizando organismos vivos.</p>
+            <p class="mb-0 text-info">**Ejemplos:** Producción de enzimas para detergentes, desarrollo de nuevos materiales biodegradables, y fabricación de compuestos químicos en biorreactores.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item mt-2" style="background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(0, 0, 255, 0.5);">
+        <h2 class="accordion-header" id="headingBlue">
+          <button class="accordion-button collapsed text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBlue" aria-expanded="false" aria-controls="collapseBlue" style="background: rgba(0, 0, 255, 0.4); font-weight: bold;">
+            🔵 Biotecnología Azul (Marina)
+          </button>
+        </h2>
+        <div id="collapseBlue" class="accordion-collapse collapse" aria-labelledby="headingBlue" data-bs-parent="#accordionTipos">
+          <div class="accordion-body text-start">
+            <p>Explota los recursos marinos y acuáticos. Es la menos desarrollada, pero tiene un potencial enorme.</p>
+            <p class="mb-0 text-info">**Ejemplos:** Investigación de enzimas y compuestos de algas para cosméticos y fármacos, y uso de organismos marinos para la **biorremediación** (limpieza de derrames).</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="mapa" class="container my-5">
+  <h2 class="section-title">📍 Orígenes e Hitos Clave de la Biotecnología</h2>
+  <div id="mapa-biotech" style="height: 500px; width: 100%; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.5);"></div>
+</section>
+
+<script>
+const btnTop = document.getElementById("btnTop");
+
+window.onscroll = () => {
+  if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+    btnTop.style.display = "block";
+  } else {
+    btnTop.style.display = "none";
+  }
+};
+
+btnTop.onclick = () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+};
+</script>
+
+<!-- 💬 Botón flotante del chatbot -->
+<div id="chatbot-toggle">💬</div>
+
+<!-- Ventana del Chatbot -->
+<div id="chatbot-window" class="hidden">
+  <div id="chatbot-header">🤖 Chatbot Biotecnológico
+    <span id="chatbot-close">✖</span>
+  </div>
+  <div id="chatbot-messages"></div>
+  <div id="chatbot-input-area">
+    <input type="text" id="chatbot-input" placeholder="Escribe tu mensaje...">
+    <button id="chatbot-send">Enviar</button>
+  </div>
+</div>
+
+<style>
+/* Botón flotante */
+#chatbot-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #28a745;
+  color: white;
+  font-size: 24px;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+  z-index: 1000;
+}
+#chatbot-toggle:hover { transform: scale(1.1); }
+
+/* Ventana del chatbot */
+#chatbot-window {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 320px;
+  height: 400px;
+  background: #1e1e1e;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  overflow: hidden;
+  z-index: 1000;
+}
+#chatbot-window.hidden { display: none; }
+
+#chatbot-header {
+  background: #28a745;
+  color: white;
+  padding: 10px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#chatbot-header span { cursor: pointer; }
+
+#chatbot-messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  font-size: 14px;
+  color: white;
+}
+.message {
+  margin: 5px 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  max-width: 80%;
+}
+.user { background: #007bff; margin-left: auto; color: white; }
+.bot { background: #444; margin-right: auto; color: #eee; }
+
+#chatbot-input-area {
+  display: flex;
+  border-top: 1px solid #333;
+}
+#chatbot-input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: #2c2c2c;
+  color: white;
+}
+#chatbot-send {
+  background: #28a745;
+  border: none;
+  color: white;
+  padding: 0 15px;
+  cursor: pointer;
+}
+</style>
+
+<script>
+const toggleBtn = document.getElementById("chatbot-toggle");
+const chatWindow = document.getElementById("chatbot-window");
+const closeBtn = document.getElementById("chatbot-close");
+const sendBtn = document.getElementById("chatbot-send");
+const input = document.getElementById("chatbot-input");
+const messages = document.getElementById("chatbot-messages");
+
+// Estado de memoria del bot
+let contexto = [];
+
+// Abrir/cerrar chatbot
+toggleBtn.onclick = () => chatWindow.classList.toggle("hidden");
+closeBtn.onclick = () => chatWindow.classList.add("hidden");
+
+// Función para mostrar mensajes
+function addMessage(text, sender) {
+  const msg = document.createElement("div");
+  msg.classList.add("message", sender);
+  msg.innerHTML = text;
+  messages.appendChild(msg);
+  messages.scrollTop = messages.scrollHeight;
+}
+
+// Procesar entrada del usuario
+function procesarMensaje() {
+  const texto = input.value.trim();
+  if (texto === "") return;
+
+  addMessage(texto, "user");
+  contexto.push(texto.toLowerCase());
+
+  let respuesta = "No estoy seguro de eso 🤔. Pregúntame sobre biotecnología, CRISPR, ventajas, riesgos o futuro.";
+
+  if (texto.toLowerCase().includes("hola")) {
+    respuesta = "¡Hola! 👋 ¿Quieres hablar de biotecnología, historia o aplicaciones?";
+  } else if (texto.toLowerCase().includes("biotecnología")) {
+    respuesta = "La biotecnología usa organismos vivos para crear productos y soluciones útiles.";
+  } else if (texto.toLowerCase().includes("crispr")) {
+    respuesta = "CRISPR-Cas9 es una técnica para editar genes de forma precisa y revolucionaria.";
+  } else if (texto.toLowerCase().includes("ventajas")) {
+    respuesta = "✅ Ventajas: mejora cultivos, cura enfermedades, produce energía renovable.";
+  } else if (texto.toLowerCase().includes("riesgos")) {
+    respuesta = "⚠️ Riesgos: dilemas éticos, posibles impactos ambientales, desigualdad de acceso.";
+  } else if (texto.toLowerCase().includes("futuro")) {
+    respuesta = "🚀 En el futuro: órganos impresos en 3D, terapias genéticas más accesibles y agricultura sostenible.";
+  } else if (texto.toLowerCase().includes("gracias")) {
+    respuesta = "¡De nada! 😄 ¿Quieres que te cuente algo más?";
+  } else if (texto.toLowerCase().includes("adios")) {
+    respuesta = "¡Hasta luego! 👋 Espero haberte ayudado.";
+  }
+
+  addMessage(respuesta, "bot");
+  input.value = "";
+}
+
+
+
+// Eventos
+sendBtn.onclick = procesarMensaje;
+input.addEventListener("keypress", e => { if (e.key === "Enter") procesarMensaje(); });
+
+// Mensaje inicial
+addMessage("🤖 Hola, soy tu asistente de biotecnología. Escríbeme algo para empezar.", "bot");
+</script>
+
+<!-- 🔄 Botón de Subir/Bajar -->
+<button id="btnScroll" title="Subir o bajar">⬇️</button>
+
+<style>
+#btnScroll {
+  position: fixed;
+  bottom: 25px;
+  left: 25px;
+  z-index: 1000;
+  font-size: 22px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  display: none;
+  transition: all 0.3s ease-in-out;
+}
+
+#btnScroll:hover {
+  background: rgba(255, 255, 255, 0.4);
+  transform: scale(1.15);
+}
+</style>
+
+<script>
+const btnScroll = document.getElementById("btnScroll");
+
+// Mostrar botón cuando se hace scroll
+window.addEventListener("scroll", () => {
+  const nearTop = window.scrollY < 200;
+  const nearBottom = window.innerHeight + window.scrollY >= document.body.scrollHeight - 200;
+
+  // Mostrar/ocultar
+  if (nearTop && document.body.scrollHeight > window.innerHeight) {
+    btnScroll.style.display = "block";
+    btnScroll.textContent = "⬇️"; // Mostrar bajar
+  } else if (!nearTop && !nearBottom) {
+    btnScroll.style.display = "block";
+    btnScroll.textContent = "⬇️"; // Bajar
+  } else if (nearBottom) {
+    btnScroll.style.display = "block";
+    btnScroll.textContent = "⬆️"; // Subir
+  } else {
+    btnScroll.style.display = "none";
+  }
+});
+
+// Acción al hacer clic
+btnScroll.onclick = () => {
+  if (btnScroll.textContent === "⬇️") {
+    window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+  } else {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+};
+</script>
+
+<section id="etica" class="container my-5 pt-4">
+    <h2 class="section-title text-center mb-5">🧐 El Dilema Ético de la Biotecnología</h2>
+    
+    <div class="p-4 mx-auto rounded shadow-lg text-center" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); max-width: 800px;">
+        <h3 class="mb-4 text-warning">🧬 ¿Hasta dónde debe llegar la Edición Genética Humana?</h3>
+        <p class="lead mb-5">El sistema CRISPR permite corregir defectos genéticos. ¿Deberíamos permitir solo la corrección de enfermedades o también la mejora de rasgos?</p>
+
+        <div class="row g-4">
+            
+            <div class="col-md-6">
+                <div id="card-si" class="card h-100 p-3" style="background: rgba(0, 128, 0, 0.4); border: 2px solid #28a745;">
+                    <div class="card-body">
+                        <h4 class="card-title text-success">✅ SÍ, es ético (Terapia)</h4>
+                        <p class="card-text text-start">
+                            Es una obligación moral usar la tecnología para eliminar el sufrimiento genético.
+                        </p>
+                    </div>
+                </div>
+                <button class="btn btn-success mt-3 w-100" onclick="votar('SI_TERAPIA')">Votar SÍ</button>
+            </div>
+
+            <div class="col-md-6">
+                <div id="card-no" class="card h-100 p-3" style="background: rgba(255, 0, 0, 0.4); border: 2px solid #dc3545;">
+                    <div class="card-body">
+                        <h4 class="card-title text-danger">❌ NO, es peligroso (Eugenesia)</h4>
+                        <p class="card-text text-start">
+                            Abre la puerta a la desigualdad y a efectos que no conocemos a largo plazo.
+                        </p>
+                    </div>
+                </div>
+                <button class="btn btn-danger mt-3 w-100" onclick="votar('NO_PELIGRO')">Votar NO</button>
+            </div>
+            
+        </div>
+        <div id="mensaje-voto" class="mt-4 alert alert-info" style="display: none;">
+            ¡Voto registrado! Puedes revisar la Hoja de Cálculo.
+        </div>
+    </div>
+  </section>
+
+  <script>
+    // 🧠 CÓDIGO JAVASCRIPT PARA ENVIAR EL VOTO A GOOGLE SHEETS
+    
+    // 🛑 IMPORTANTE: REEMPLAZA ESTO CON LA URL DE TU IMPLEMENTACIÓN DE APPS SCRIPT
+    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwRTGVtNgV8w_Qj1rVvw-9BsDiMwJNcj_18OcGR1UezCiE6NqSgB8-a69PtKGak5mxR/exec'; 
+
+    function votar(opcion) {
+        
+        // Crea un objeto para mandar el voto
+        const datos = {
+            voto: opcion
+        };
+        
+        // Muestra un mensaje mientras se envía
+        const mensajeDiv = document.getElementById('mensaje-voto');
+        mensajeDiv.textContent = 'Enviando voto... ⏳';
+        mensajeDiv.style.display = 'block';
+
+        // Usa la API Fetch para enviar la información
+        fetch(APPS_SCRIPT_URL, {
+            method: 'POST',
+            mode: 'no-cors', // Necesario para evitar problemas de CORS
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded',
+            },
+            // Codifica el voto para enviarlo en el cuerpo de la petición
+            body: `voto=${encodeURIComponent(opcion)}`
+        })
+        .then(response => {
+            // Animación de éxito en la tarjeta
+            const cardId = (opcion === 'SI_TERAPIA') ? 'card-si' : 'card-no';
+            document.getElementById(cardId).classList.add('border-5', 'shadow-lg');
+            setTimeout(() => {
+              document.getElementById(cardId).classList.remove('border-5', 'shadow-lg');
+            }, 500);
+
+            // Muestra mensaje de éxito
+            mensajeDiv.textContent = '¡Voto registrado con éxito! Gracias.';
+            mensajeDiv.classList.remove('alert-info');
+            mensajeDiv.classList.add('alert-success');
+        })
+        .catch(error => {
+            console.error('Error al guardar el voto:', error);
+            mensajeDiv.textContent = '¡Error! No se pudo guardar el voto. Intenta más tarde.';
+            mensajeDiv.classList.remove('alert-info');
+            mensajeDiv.classList.add('alert-danger');
+        });
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script>
+  // Inicializa el mapa y lo centra. [Latitud, Longitud], Zoom (2 es mundial)
+  var map = L.map('mapa-biotech').setView([20, 0], 2); 
+
+  // Carga las capas visuales del mapa (usando OpenStreetMap)
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+
+  // DATOS DE LOS HITOS CLAVE DE LA BIOTECNOLOGÍA
+  var lugares = [
+      {
+          subtema: "Biotecnología Antigua (Pan y Cerveza)",
+          lugar: "Mesopotamia (Irak)",
+          lat: 33.3152,
+          lon: 44.3661
+      },
+      {
+          subtema: "Descubrimiento de la Penicilina (1928)",
+          lugar: "Londres, Inglaterra",
+          lat: 51.5283,
+          lon: -0.1308 
+      },
+      {
+          subtema: "Estructura del ADN (Watson y Crick)",
+          lugar: "Cambridge, Inglaterra",
+          lat: 52.2053,
+          lon: 0.1218
+      },
+      {
+          subtema: "Primer ADN Recombinante (1972)",
+          lugar: "Stanford, California, EE. UU.",
+          lat: 37.4275,
+          lon: -122.1697
+      },
+      {
+          subtema: "Invención de CRISPR (Edición Genética)",
+          lugar: "Berkeley, California, EE. UU.",
+          lat: 37.8715,
+          lon: -122.2730
+      }
+  ];
+
+  // Recorre el arreglo y añade los marcadores al mapa
+  lugares.forEach(function(lugar) {
+      L.marker([lugar.lat, lugar.lon]).addTo(map)
+          .bindPopup(
+              "<b>" + lugar.subtema + "</b><br>" + lugar.lugar
+          );
+  });
+</script>
+
+<script>
+const toggleBtn = document.getElementById("toggleTheme");
+const body = document.body;
+
+// Revisar preferencia guardada
+if (localStorage.getItem("theme") === "light") {
+  body.classList.add("light-mode");
+  toggleBtn.textContent = "☀️";
+}
+
+toggleBtn.addEventListener("click", () => {
+  body.classList.toggle("light-mode");
+
+  if (body.classList.contains("light-mode")) {
+    localStorage.setItem("theme", "light");
+    toggleBtn.textContent = "☀️";
+  } else {
+    localStorage.setItem("theme", "dark");
+    toggleBtn.textContent = "🌙";
+  }
+});
+</script>
+
+<!-- =========================
+   Laboratorio Virtual
+========================= -->
+<section id="laboratorio" class="container my-5">
+  <h2 class="section-title">🧪 Laboratorio Virtual</h2>
+  <p class="text-center">Arrastra genes y enzimas al área de trabajo y observa el resultado.</p>
+
+  <div class="row">
+    <!-- Elementos disponibles -->
+    <div class="col-md-4">
+      <h4>🧬 Genes</h4>
+      <div class="d-flex flex-wrap gap-2">
+        <div class="lab-item" draggable="true" data-type="gen">🌱 Gen Resistencia</div>
+        <div class="lab-item" draggable="true" data-type="gen">💊 Gen Curativo</div>
+        <div class="lab-item" draggable="true" data-type="gen">🌸 Gen Floración</div>
+      </div>
+
+      <h4 class="mt-4">⚡ Enzimas</h4>
+      <div class="d-flex flex-wrap gap-2">
+        <div class="lab-item" draggable="true" data-type="enzima">⚡ Enzima Catalizadora</div>
+        <div class="lab-item" draggable="true" data-type="enzima">🔥 Enzima Mutante</div>
+        <div class="lab-item" draggable="true" data-type="enzima">💧 Enzima Hidratante</div>
+      </div>
+    </div>
+
+    <!-- Área de trabajo -->
+    <div class="col-md-8">
+      <div id="lab-area" class="p-5 text-center">
+        🧪 Arrastra aquí tus elementos
+      </div>
+      <div id="lab-result" class="mt-3 alert alert-info text-center" style="display:none;"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #lab-area {
+    min-height: 200px;
+    border: 2px dashed #00ffea;
+    border-radius: 10px;
+    background: rgba(0,0,0,0.2);
+    color: #ccc;
+    font-size: 1.2rem;
+    transition: background 0.3s;
+  }
+  #lab-area.dragover {
+    background: rgba(0,255,234,0.2);
+    color: #00ffea;
+  }
+  .lab-item {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid #00ffea;
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: grab;
+    user-select: none;
+  }
+  .lab-item:active {
+    cursor: grabbing;
+  }
+</style>
+
+<script>
+/* =========================
+   Laboratorio Virtual JS
+========================= */
+const labArea = document.getElementById("lab-area");
+const labResult = document.getElementById("lab-result");
+let currentGen = null;
+let currentEnzima = null;
+
+labArea.addEventListener("dragover", e => {
+  e.preventDefault();
+  labArea.classList.add("dragover");
+});
+
+labArea.addEventListener("dragleave", () => {
+  labArea.classList.remove("dragover");
+});
+
+labArea.addEventListener("drop", e => {
+  e.preventDefault();
+  labArea.classList.remove("dragover");
+
+  const type = e.dataTransfer.getData("type");
+  const content = e.dataTransfer.getData("content");
+
+  if (type === "gen") {
+    currentGen = content;
+  } else if (type === "enzima") {
+    currentEnzima = content;
+  }
+
+  if (currentGen && currentEnzima) {
+    showResult(currentGen, currentEnzima);
+    currentGen = null;
+    currentEnzima = null;
+  } else {
+    labArea.innerHTML = "🧪 Has agregado: " + content + "<br>(Ahora agrega el otro elemento)";
+  }
+});
+
+// Preparar items arrastrables
+document.querySelectorAll(".lab-item").forEach(item => {
+  item.addEventListener("dragstart", e => {
+    e.dataTransfer.setData("type", item.dataset.type);
+    e.dataTransfer.setData("content", item.textContent);
+  });
+});
+
+// Posibles resultados
+const resultados = [
+  "🌱 Nueva planta resistente a plagas",
+  "💊 Desarrollo de medicamento experimental",
+  "🌸 Flor gigante bioluminiscente",
+  "🧬 Mutación inesperada con poderes raros",
+  "🍀 Híbrido de alto rendimiento agrícola",
+  "⚠️ Experimento fallido (pero interesante)"
+];
+
+function showResult(gen, enzima) {
+  const randomResult = resultados[Math.floor(Math.random() * resultados.length)];
+  labResult.style.display = "block";
+  labResult.textContent = `Combinaste ${gen} + ${enzima} → Resultado: ${randomResult}`;
+  labArea.innerHTML = "🧪 Arrastra aquí tus elementos";
+}
+</script>
+
+
+<!-- =========================
+   PACK FUTURISTA
+========================= -->
+
+<!-- Pantalla inicial estilo computadora -->
+<div id="splashScreen" style="position:fixed; top:0; left:0; width:100%; height:100%; background:black; color:#00ffea; font-family:monospace; display:flex; justify-content:center; align-items:center; z-index:9999;">
+  <div id="splashText"></div>
+</div>
+
+<!-- Canvas para partículas -->
+<canvas id="bgParticles" style="position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;"></canvas>
+
+<!-- Botón modo Matrix -->
+<button id="matrixBtn" class="btn btn-outline-info" style="position:fixed; bottom:80px; right:20px; z-index:10000;">☢️ Matrix</button>
+
+<style>
+/* Neon / glitch navbar */
+.navbar {
+  background: rgba(10,10,10,0.9) !important;
+  box-shadow: 0 0 15px #00ffea;
+}
+.navbar-brand, .nav-link {
+  color: #00ffea !important;
+  text-shadow: 0 0 8px #00ffee;
+}
+.navbar-brand:hover, .nav-link:hover {
+  color: #ff00e6 !important;
+  text-shadow: 0 0 12px #ff00e6;
+}
+
+/* Efecto glitch para títulos */
+.glitch {
+  position: relative;
+  color: white;
+  font-size: 2.5rem;
+  animation: glitch 1s infinite;
+}
+@keyframes glitch {
+  0% { text-shadow: 2px 0 #ff00e6, -2px 0 #00ffea; }
+  20% { text-shadow: -2px -2px #ff00e6, 2px 2px #00ffea; }
+  40% { text-shadow: 2px 2px #ff00e6, -2px -2px #00ffea; }
+  60% { text-shadow: -2px 0 #ff00e6, 2px 0 #00ffea; }
+  80% { text-shadow: 0 2px #ff00e6, 0 -2px #00ffea; }
+  100% { text-shadow: 2px -2px #ff00e6, -2px 2px #00ffea; }
+}
+</style>
+
+<script>
+/* Pantalla de inicio estilo terminal */
+const splashText = document.getElementById("splashText");
+const splashScreen = document.getElementById("splashScreen");
+const loadingMsg = "Accessing BioTech+ System... Initializing Future Protocols...";
+let i = 0;
+function typeWriter() {
+  if (i < loadingMsg.length) {
+    splashText.textContent += loadingMsg.charAt(i);
+    i++;
+    setTimeout(typeWriter, 60);
+  } else {
+    setTimeout(()=> splashScreen.style.display = "none", 1500);
+  }
+}
+typeWriter();
+
+/* Fondo partículas */
+const canvas = document.getElementById('bgParticles');
+const ctx = canvas.getContext('2d');
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let particles = [];
+for (let i=0; i<100; i++) {
+  particles.push({
+    x: Math.random()*canvas.width,
+    y: Math.random()*canvas.height,
+    r: Math.random()*2+1,
+    dx: (Math.random()-0.5)*0.5,
+    dy: (Math.random()-0.5)*0.5
+  });
+}
+function drawParticles(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  ctx.fillStyle = "#00ffea";
+  particles.forEach(p=>{
+    ctx.beginPath();
+    ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+    ctx.fill();
+    p.x+=p.dx; p.y+=p.dy;
+    if(p.x<0||p.x>canvas.width) p.dx*=-1;
+    if(p.y<0||p.y>canvas.height) p.dy*=-1;
+  });
+  requestAnimationFrame(drawParticles);
+}
+drawParticles();
+window.addEventListener("resize", ()=>{
+  canvas.width=window.innerWidth;
+  canvas.height=window.innerHeight;
+});
+
+/* Matrix mode */
+let matrixActive=false;
+let matrixInterval;
+const matrixBtn=document.getElementById("matrixBtn");
+matrixBtn.addEventListener("click",()=>{
+  if(!matrixActive){
+    startMatrix();
+    matrixBtn.textContent="❌ Stop Matrix";
+    matrixActive=true;
+  } else {
+    stopMatrix();
+    matrixBtn.textContent="☢️ Matrix";
+    matrixActive=false;
+  }
+});
+function startMatrix(){
+  const letters = "01";
+  const fontSize=14;
+  const columns = canvas.width/fontSize;
+  const drops = Array(Math.floor(columns)).fill(1);
+  matrixInterval = setInterval(()=>{
+    ctx.fillStyle="rgba(0,0,0,0.05)";
+    ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle="#0f0";
+    ctx.font=fontSize+"px monospace";
+    for(let i=0;i<drops.length;i++){
+      const text=letters.charAt(Math.floor(Math.random()*letters.length));
+      ctx.fillText(text,i*fontSize,drops[i]*fontSize);
+      if(drops[i]*fontSize>canvas.height && Math.random()>0.975){ drops[i]=0; }
+      drops[i]++;
+    }
+  },50);
+}
+function stopMatrix(){
+  clearInterval(matrixInterval);
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  drawParticles();
+}
+</script>
+
+<!-- 📘 Glosario Interactivo -->
+<section id="glosario" class="container my-5">
+  <h2 class="section-title">📘 Glosario Biotecnológico</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card p-3 term-card" data-term="ADN Recombinante">
+        <h4>🧬 ADN Recombinante</h4>
+        <p>Combinación de ADN de diferentes organismos para obtener nuevas funciones genéticas.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-3 term-card" data-term="CRISPR-Cas9">
+        <h4>✂️ CRISPR-Cas9</h4>
+        <p>Herramienta de edición genética que permite modificar secuencias de ADN con precisión.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-3 term-card" data-term="Nanobiotecnología">
+        <h4>⚛️ Nanobiotecnología</h4>
+        <p>Uso de nanotecnología para crear dispositivos y sistemas biológicos a escala molecular.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.term-card {
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.term-card:hover {
+  background: rgba(0,255,255,0.15);
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0,255,255,0.4);
+}
+</style>
+
+<script>
+document.querySelectorAll(".term-card").forEach(card => {
+  card.addEventListener("click", () => {
+    alert(`🔬 Definición: ${card.dataset.term}`);
+  });
+});
+</script>
+
+<!-- 📊 Gráfica de Crecimiento Biotecnológico -->
+<section id="grafica" class="container my-5">
+  <h2 class="section-title">📈 Evolución de la Biotecnología Moderna</h2>
+  <canvas id="graficoBio"></canvas>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const ctxBio = document.getElementById('graficoBio');
+new Chart(ctxBio, {
+  type: 'line',
+  data: {
+    labels: ['1980', '1990', '2000', '2010', '2020', '2030'],
+    datasets: [{
+      label: 'Avances Científicos',
+      data: [10, 20, 40, 70, 120, 200],
+      borderColor: '#00f2fe',
+      backgroundColor: 'rgba(0,255,255,0.3)',
+      tension: 0.4,
+      fill: true,
+    }]
+  },
+  options: {
+    scales: {
+      y: { beginAtZero: true, grid: { color: 'rgba(255,255,255,0.1)' } },
+      x: { grid: { color: 'rgba(255,255,255,0.1)' } }
+    },
+    plugins: {
+      legend: { labels: { color: 'white' } }
+    }
+  }
+});
+</script>
+
+<!-- 💬 Frases inspiradoras -->
+<section id="frases" class="container my-5 text-center">
+  <h2 class="section-title">💬 Frases Inspiradoras</h2>
+  <blockquote id="fraseActual" style="font-size:1.2rem; opacity:0.9;"></blockquote>
+</section>
+
+<script>
+const frases = [
+  "“La biotecnología es el arte de usar la vida para mejorar la vida.”",
+  "“Cada célula es una historia esperando ser contada.”",
+  "“La ciencia de hoy es la medicina del mañana.”",
+  "“No hay límites para la innovación cuando la naturaleza es nuestra guía.”"
+];
+let e = 0;
+function cambiarFrase() {
+  document.getElementById("fraseActual").textContent = frases[e];
+  e = (e + 1) % frases.length;
+}
+cambiarFrase();
+setInterval(cambiarFrase, 5000);
+</script>
+
+<!-- 🚀 El Futuro de la Biotecnología -->
+<section id="futuro" class="container my-5">
+  <h2 class="section-title">🚀 El Futuro de la Biotecnología</h2>
+  <div class="progress my-3">
+    <div class="progress-bar bg-info progress-bar-striped progress-bar-animated" style="width: 85%">Medicina Genética 85%</div>
+  </div>
+  <div class="progress my-3">
+    <div class="progress-bar bg-success progress-bar-striped progress-bar-animated" style="width: 70%">Nanobiotecnología 70%</div>
+  </div>
+  <div class="progress my-3">
+    <div class="progress-bar bg-warning progress-bar-striped progress-bar-animated" style="width: 90%">Bioimpresión 3D 90%</div>
+  </div>
+</section>
+
+<!-- 🧬 Línea del tiempo horizontal -->
+<section id="timeline" class="container my-5">
+  <h2 class="section-title">🧬 Evolución de la Biotecnología</h2>
+  <div class="timeline-horizontal">
+    <div class="event"><span>1953</span><p>Descubrimiento de la estructura del ADN.</p></div>
+    <div class="event"><span>1973</span><p>Primer ADN recombinante en laboratorio.</p></div>
+    <div class="event"><span>2003</span><p>Finaliza el Proyecto Genoma Humano.</p></div>
+    <div class="event"><span>2020</span><p>Uso de CRISPR en tratamientos médicos.</p></div>
+    <div class="event"><span>2030+</span><p>Avances en bioimpresión y terapias personalizadas.</p></div>
+  </div>
+</section>
+
+<style>
+.timeline-horizontal {
+  display: flex;
+  overflow-x: auto;
+  gap: 30px;
+  padding: 20px;
+  scrollbar-width: none;
+}
+.timeline-horizontal::-webkit-scrollbar { display: none; }
+.timeline-horizontal .event {
+  flex: 0 0 200px;
+  background: rgba(0,255,255,0.1);
+  border-radius: 20px;
+  text-align: center;
+  padding: 15px;
+  transition: all 0.3s ease;
+}
+.timeline-horizontal .event:hover {
+  background: rgba(0,255,255,0.3);
+  transform: scale(1.1);
+}
+.timeline-horizontal span {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #00f2fe;
+  display: block;
+}
+</style>
+
+<!-- 💡 Animación de despedida -->
+<div id="despedida">
+  <h2>🌱 Gracias por visitar nuestro sitio</h2>
+  <p>Sigue explorando la ciencia que transforma el mundo.</p>
+</div>
+
+<style>
+#despedida {
+  position: fixed;
+  bottom: -200px;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(90deg, #00f2fe, #4facfe);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+  animation: subir 8s ease-in-out infinite alternate;
+}
+@keyframes subir {
+  0% { bottom: -200px; opacity: 0; }
+  50% { bottom: 20px; opacity: 1; }
+  100% { bottom: -200px; opacity: 0; }
+}
+</style>
+
+
+<!-- Footer -->
+  <footer>
+    <p>🌐 Proyecto Juvenil sobre Biotecnología — 2025</p>
+  </footer>
+
+</body>
+</html>
